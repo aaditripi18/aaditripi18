@@ -6,6 +6,10 @@ I enjoy building complete systems, from the data pipeline and model to the backe
 
 Many of my projects start from a question that usually goes unchecked: *Is this model file safe? Is this benchmark score real? Did the server actually forget my data?* Each one answers it on public data, with every number traceable to a log.
 
+**Open to AI/ML and software engineering roles in 2027, as an intern or full-time.**
+
+🌐 **Portfolio:** [aaditya-tripathi.vercel.app](https://aaditya-tripathi.vercel.app) &nbsp;·&nbsp; 📄 [Résumé (PDF)](https://aaditya-tripathi.vercel.app/Aaditya_Tripathi_Resume.pdf)
+
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
@@ -30,7 +34,10 @@ Many of my projects start from a question that usually goes unchecked: *Is this 
 
 ### Highlights
 
-- 🥉 **3rd place, AI Hackathon at the India AI Impact Summit 2026**, in a team of 4.
+- 📄 **Paper accepted at eHaCON 2026** (8th International Ethical Hacking Conference, UEM Kolkata; Springer LNNS), on contextual privilege-escalation scoring for Windows.
+- 💡 **Named inventor on 3 Indian patent applications** with VIT, two of them published in 2026.
+- 💼 **Cyber Security Intern at CyberKnight, Dubai** (May to July 2026), working on evidence-based APT attribution.
+- 🥉 **3rd place, AI Hackathon: The Intelligent Innovation Challenge** (February 2026), a pre-summit event of the India AI Impact Summit 2026 at VIT, in a team of 4.
 - Competed in the **Caterpillar hackathon 2026**, building an in-cab safety assistant for heavy machinery in a team of 4.
 - Shipped **3 tools with live web demos** that anyone can try in the browser.
 - Tested my work on **real public data**: 39 AI models, 8 security benchmarks, 105 attack recordings and a 100,000-image medical dataset.
@@ -55,4 +62,4 @@ Many of my projects start from a question that usually goes unchecked: *Is this 
 
 ### Contact
 
-📧 aaditripi@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/aaditya-tripathi-35b7573a4)
+🌐 [Portfolio](https://aaditya-tripathi.vercel.app) · 📄 [Résumé](https://aaditya-tripathi.vercel.app/Aaditya_Tripathi_Resume.pdf) · 📧 aaditripi@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/aaditya-tripathi-35b7573a4) · 🧩 [LeetCode](https://leetcode.com/u/aaditripi18/)
