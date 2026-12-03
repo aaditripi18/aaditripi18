@@ -36,7 +36,7 @@ Many of my projects start from a question that usually goes unchecked: *Is this 
 
 - 📄 **Paper accepted at eHaCON 2026** (8th International Ethical Hacking Conference, UEM Kolkata; Springer LNNS), on contextual privilege-escalation scoring for Windows.
 - 💡 **Named inventor on 3 Indian patent applications** with VIT, two of them published in 2026.
-- 💼 **Cyber Security Intern at CyberKnight, Dubai** (May to July 2026), working on evidence-based APT attribution.
+- 💼 **Cyber Security Intern at CyberKnight, Dubai** (May to July 2026). My internship project was the [SOC APT Attribution Platform](https://github.com/aaditripi18/soc-apt-attribution-platform) ([live demo](https://soc-apt-attribution.vercel.app)), which names a threat group only on evidence specific to that group.
 - 🥉 **3rd place, AI Hackathon: The Intelligent Innovation Challenge** (February 2026), a pre-summit event of the India AI Impact Summit 2026 at VIT, in a team of 4.
 - Competed in the **Caterpillar hackathon 2026**, building an in-cab safety assistant for heavy machinery in a team of 4.
 - Shipped **3 tools with live web demos** that anyone can try in the browser.
