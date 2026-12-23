@@ -10,7 +10,7 @@ Final-year student at **Vellore Institute of Technology (VIT), Vellore** · Soft
 
 I enjoy building complete systems, from the data pipeline and model to the backend API and the interface people use. I work across **Python, Java, C, C++ and TypeScript**.
 
-Many of my projects start from a question that usually goes unchecked: *Is this model file safe? Is this benchmark score real? Did the server actually forget my data?* Each one answers it on public data, with every number traceable to a log. My [portfolio](https://aaditya-tripathi.vercel.app) tells the full story: every project with its problem, method and results, my [research and patents](https://aaditya-tripathi.vercel.app/research), and [my internship and education](https://aaditya-tripathi.vercel.app/about).
+Many of my projects start from a question that usually goes unchecked: *Is this model file safe? Is this benchmark score real? What does an AI read in a file that I cannot see?* Each one answers it on public data, with every number traceable to a log. My [portfolio](https://aaditya-tripathi.vercel.app) tells the full story: every project with its problem, method and results, my [research and patents](https://aaditya-tripathi.vercel.app/research), and [my internship and education](https://aaditya-tripathi.vercel.app/about).
 
 **Open to AI/ML and software engineering roles in 2027, as an intern or full-time.**
 
@@ -40,13 +40,13 @@ Many of my projects start from a question that usually goes unchecked: *Is this 
 
 ### Highlights
 
-- 📄 **[Paper accepted at eHaCON 2026](https://aaditya-tripathi.vercel.app/research)** (8th International Ethical Hacking Conference, UEM Kolkata; Springer LNNS), on contextual privilege-escalation scoring for Windows.
+- 📄 **[Paper presented at eHaCON 2026](https://aaditya-tripathi.vercel.app/research)** (8th International Ethical Hacking Conference, UEM Kolkata; Springer LNNS), on contextual privilege-escalation scoring for Windows.
 - 💡 **Named inventor on 3 Indian patent applications** with VIT, two of them published in 2026 ([details and publications](https://aaditya-tripathi.vercel.app/research)).
 - 💼 **Cyber Security Intern at CyberKnight, Dubai** (May to July 2026). My internship project was the [SOC APT Attribution Platform](https://aaditya-tripathi.vercel.app/work/soc-apt-attribution) ([live demo](https://soc-apt-attribution.vercel.app) · [code](https://github.com/aaditripi18/soc-apt-attribution-platform)), which names a threat group only on evidence specific to that group.
 - 🥉 **3rd place, AI Hackathon: The Intelligent Innovation Challenge** (February 2026), a pre-summit event of the India AI Impact Summit 2026 at VIT, in a team of 4 ([project](https://aaditya-tripathi.vercel.app/work/protein-impact-explorer)).
 - Competed in the **Caterpillar hackathon 2026**, building an in-cab safety assistant for heavy machinery in a team of 4.
-- Shipped **3 tools with live web demos** that anyone can try in the browser.
-- Tested my work on **real public data**: 39 AI models, 8 security benchmarks, 105 attack recordings and a 100,000-image medical dataset.
+- Shipped **5 tools with live web demos** that anyone can try in the browser: [Stowaway](https://stowaway-jade.vercel.app), [leakcheck](https://leakcheck-nu.vercel.app), [Sightline](https://sightline-eta-three.vercel.app/scan.html), [pixelproof](https://pixelproof-taupe.vercel.app/redact.html) and [SOC APT Attribution](https://soc-apt-attribution.vercel.app).
+- Tested my work on **real public data**: 39 AI models, 8 security benchmarks, 105 attack recordings, 110 public PDFs and a 100,000-image medical dataset.
 
 ### Featured work
 
@@ -57,6 +57,8 @@ Each name links to the project's page on my portfolio.
 | [**Stowaway**](https://aaditya-tripathi.vercel.app/work/stowaway) | Scans AI model files for hidden data. On 39 popular models, the file alone exposed a planted payload in 16. |
 | [**Pedigree**](https://aaditya-tripathi.vercel.app/work/pedigree) | Audited 600 Hugging Face models from their weights: 28.8% of models with a related earlier model didn't declare it. |
 | [**leakcheck**](https://aaditya-tripathi.vercel.app/work/leakcheck) | Audited 8 ML benchmarks: 44.3% of CIC-IoT2023 test rows copy a training row. |
+| [**Sightline**](https://aaditya-tripathi.vercel.app/work/sightline) | Finds text an AI reads but a person cannot see. It found all 110 false facts hidden in real public PDFs, with a false alarm in 9 files. |
+| [**pixelproof**](https://aaditya-tripathi.vercel.app/work/pixelproof) | Measures when blurred or pixelated text can be read back. None of 192 mosaic settings was safe. |
 | [**SOC APT Attribution**](https://aaditya-tripathi.vercel.app/work/soc-apt-attribution) | My CyberKnight internship project: names a threat group only on group-specific evidence, with no wrong names in any test. |
 | [**CPES**](https://aaditya-tripathi.vercel.app/work/cpes) | Explainable Windows privilege-escalation scoring; the basis of my eHaCON 2026 paper. |
 | [**Proof of Forgetting**](https://aaditya-tripathi.vercel.app/work/proof-of-forgetting) | Tests the checks used to prove a shared model forgot someone’s data: in 46 of 46 runs, the usual check could not tell a server that did nothing. |
