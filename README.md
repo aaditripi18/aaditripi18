@@ -40,7 +40,7 @@ Many of my projects start from a question that usually goes unchecked: *Is this 
 
 ### Highlights
 
-- 📄 **[Paper presented at eHaCON 2026](https://aaditya-tripathi.vercel.app/research)** (8th International Ethical Hacking Conference, UEM Kolkata; Springer LNNS), on contextual privilege-escalation scoring for Windows.
+- 📄 **[Paper presented at eHaCON 2026](https://aaditya-tripathi.vercel.app/research)** (8th International Ethical Hacking Conference, presented online; Springer LNNS), on contextual privilege-escalation scoring for Windows.
 - 💡 **Named inventor on 3 Indian patent applications** with VIT, two of them published in 2026 ([details and publications](https://aaditya-tripathi.vercel.app/research)).
 - 💼 **Cyber Security Intern at CyberKnight, Dubai** (May to July 2026). My internship project was the [SOC APT Attribution Platform](https://aaditya-tripathi.vercel.app/work/soc-apt-attribution) ([live demo](https://soc-apt-attribution.vercel.app) · [code](https://github.com/aaditripi18/soc-apt-attribution-platform)), which names a threat group only on evidence specific to that group.
 - 🥉 **3rd place, AI Hackathon: The Intelligent Innovation Challenge** (February 2026), a pre-summit event of the India AI Impact Summit 2026 at VIT, in a team of 4 ([project](https://aaditya-tripathi.vercel.app/work/protein-impact-explorer)).
